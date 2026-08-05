@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>이상명 · 웹 명함</title>
+    <meta
+      name="description"
+      content="이상명 — 경북소방본부 보안담당자. 현장과 시스템을 잇는 보안."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true">
+      <div class="bg-photo"></div>
+      <div class="bg-veil"></div>
+      <div class="glow glow-a"></div>
+      <div class="glow glow-b"></div>
+      <div class="grid"></div>
+    </div>
+
+    <main class="card-stage" id="cardExport">
+      <section class="intro" aria-label="이상명 소개">
+        <figure class="portrait">
+          <img
+            src="character-gidongbok.png?v=hawkHalf"
+            alt="이상명 캐릭터 초상"
+            width="480"
+            height="480"
+            crossorigin="anonymous"
+          />
+          <span class="portrait-ring" aria-hidden="true"></span>
+        </figure>
+
+        <div class="identity">
+          <p class="role">경북소방본부 보안담당자</p>
+          <h1 class="name">이상명</h1>
+          <p class="tagline">
+            현장과 시스템을 잇는 보안으로,<br />
+            더 안전한 소방 환경을 지킵니다.
+          </p>
+
+          <div class="contacts">
+            <a class="contact" href="mailto:sanglsm@korea.kr">
+              <span class="label">Email</span>
+              <span class="value">sanglsm@korea.kr</span>
+            </a>
+            <a class="contact" href="tel:010-5204-9119">
+              <span class="label">Phone</span>
+              <span class="value">010-5204-9119</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="save-bar">
+      <button type="button" class="save-btn" id="savePng">
+        PNG로 저장
+      </button>
+      <a class="save-btn save-btn-secondary" href="character-gidongbok.png" download="이상명-캐릭터.png">
+        캐릭터 저장
+      </a>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src="save.js"></script>
+  </body>
+</html>
